@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>brick-innit — one engine, five games</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230a0c12'/><rect x='2' y='3' width='5' height='3' rx='1' fill='%236ea8fe'/><rect x='9' y='3' width='5' height='3' rx='1' fill='%2339d98a'/><rect x='2' y='7' width='5' height='3' rx='1' fill='%23ff7a90'/><rect x='9' y='7' width='5' height='3' rx='1' fill='%23ffd166'/></svg>">
+</head>
+<body>
+<main id="app">
+
+  <!-- ===== menu ===== -->
+  <section id="menu">
+    <header class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="48" height="48">
+          <rect x="3" y="6" width="13" height="7" rx="2" fill="#6ea8fe"/>
+          <rect x="18" y="6" width="13" height="7" rx="2" fill="#39d98a"/>
+          <rect x="33" y="6" width="12" height="7" rx="2" fill="#ff7a90"/>
+          <rect x="10" y="15" width="13" height="7" rx="2" fill="#ffd166"/>
+          <rect x="25" y="15" width="13" height="7" rx="2" fill="#b692ff"/>
+          <circle cx="24" cy="38" r="4" fill="#e9eef7"/>
+          <rect x="14" y="44" width="20" height="3" rx="1.5" fill="#e9eef7"/>
+        </svg>
+      </div>
+      <h1>brick&#8209;innit</h1>
+      <p class="sub">One engine. Five games that each break a rule the genre swore you couldn&rsquo;t.</p>
+    </header>
+    <div id="cards" class="cards"><!-- cards injected from the mode registry --></div>
+    <footer class="menu-foot">100% offline &middot; no build step &middot; runs in any browser, any OS</footer>
+  </section>
+
+  <!-- ===== game ===== -->
+  <section id="game" class="hidden">
+    <div id="hud">
+      <button id="toMenu" class="hud-btn">&lsaquo; Modes</button>
+      <div id="hudTitle" class="hud-title">Mode</div>
+      <div class="hud-spacer"></div>
+      <div class="hud-stat">Score <b id="score">0</b></div>
+      <div class="hud-stat">Balls <b id="lives" class="lives">&#9679;&#9679;&#9679;</b></div>
+      <button id="pauseBtn" class="hud-btn">Pause</button>
+    </div>
+    <div class="stage-wrap">
+      <canvas id="stage" width="960" height="640"></canvas>
+      <div id="overlay" class="hidden">
+        <h2 id="oTitle">Cleared</h2>
+        <p id="oSub"></p>
+        <div class="overlay-actions">
+          <button id="retry" class="btn primary">Play again</button>
+          <button id="oMenu" class="btn">All modes</button>
+        </div>
+      </div>
+    </div>
+    <div id="help" class="help"></div>
+  </section>
+
+</main>
+
+<!-- engine (order matters) -->
+<script src="engine/core.js"></script>
+<script src="engine/fx.js"></script>
+<script src="engine/entities.js"></script>
+<script src="engine/grid.js"></script>
+<script src="engine/input.js"></script>
+<script src="engine/synth.js"></script>
+<script src="engine/mode.js"></script>
+<!-- the five games -->
+<script src="modes/lifebreaker.js"></script>
+<script src="modes/prism.js"></script>
+<script src="modes/oneshot.js"></script>
+<script src="modes/gravity.js"></script>
+<script src="modes/pulse.js"></script>
+<!-- shell -->
+<script src="main.js"></script>
+</body>
+</html>

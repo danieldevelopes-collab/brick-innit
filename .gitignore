@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+# editors
+.vscode/
+.idea/
+*.swp
+# node (only used for the optional headless smoke test)
+node_modules/
