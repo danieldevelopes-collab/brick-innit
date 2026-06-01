@@ -5,7 +5,7 @@
 > to light. Gravity bends every shot. You take a single planned shot. You can
 > only break a brick *on the beat*.
 
-**By Daniel Bratcher · [@danieldevelopes-collab](https://github.com/danieldevelopes-collab)**
+**By Daniel Bracher · [@danieldevelopes-collab](https://github.com/danieldevelopes-collab)**
 · MIT licensed · vanilla HTML + JavaScript · no build step · 100% offline
 
 ![The brick-innit menu — five mode cards, each in its own accent colour](docs/menu.png)
@@ -157,4 +157,4 @@ imperfect, corrections are genuinely welcome — these are sincere thanks.
 
 ## License
 
-[MIT](LICENSE) © 2026 Daniel Bratcher (danieldevelopes-collab).
+[MIT](LICENSE) © 2026 Daniel Bracher (danieldevelopes-collab).
